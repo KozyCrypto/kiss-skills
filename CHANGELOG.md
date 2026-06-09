@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Added
+
+- **security-audit** skill — security-review a target repo or module: scope the target, fan out parallel
+  read-only sweeps (secrets, authn/authz, injection/SSRF, crypto, dependencies, deployment), verify
+  Critical/High findings against the code, severity-rank them, and output a Markdown report, CSV, and/or
+  an Asana board. CSV/Markdown need no external tools; the Asana board output uses the claude.ai Asana
+  connector.
+
 ## [1.3.0] - 2026-03-27
 
 ### Added
